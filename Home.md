@@ -1,4 +1,4 @@
-# 在线考试系统设计与实现 [PPT版本](https://github.com/gdufeZLYL/blog/raw/master/images/20180413105152.png)
+# 在线考试系统设计与实现 [PPT版本](https://github.com/gdufeZLYL/springboot-penguin/raw/dev/preview/%E7%AD%94%E8%BE%A9PPT.pptx)
 
 ## 学生信息
 <br/>姓名：**曾庆熙**
